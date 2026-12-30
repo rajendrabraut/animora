@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { useStore, getState, setState, setView } from '../state/store';
 import { findEl, patchDoc, patchElement, removeKeyframes, select, setKeyframeEasing, setTime } from '../state/actions';
