@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useStore, getState, notify, setState } from '../state/store';
 import { addElement, loadDoc, patchElement, select } from '../state/actions';
